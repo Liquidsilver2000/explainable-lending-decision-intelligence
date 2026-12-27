@@ -77,7 +77,7 @@ with overview_tab:
             nbins=28,
             barmode="overlay",
             opacity=0.75,
-            title="Debt-to-income distribution by synthetic outcome",
+            title="Debt-to-income distribution<br>by synthetic outcome",
             labels={TARGET: "Default event"},
             color_discrete_sequence=["#20cddd", "#ff8b72"],
         )
@@ -89,7 +89,7 @@ with overview_tab:
             y="debt_to_income",
             color=TARGET,
             hover_data=["annual_income_k", "recent_delinquencies"],
-            title="Synthetic application feature space",
+            title="Synthetic application<br>feature space",
             color_discrete_sequence=["#20cddd", "#ff8b72"],
         )
         st.plotly_chart(fig, width="stretch")

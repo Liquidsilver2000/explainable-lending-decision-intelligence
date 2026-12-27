@@ -26,6 +26,10 @@ Python 3.11–3.13, Streamlit, pandas, NumPy, scikit-learn, and Plotly.
 
 ![Application screenshot](assets/screenshots/application.png)
 
+
+![Analytical workflow](assets/screenshots/02_analytical_workflow.png)
+
+*Analytical workflow: representative analytical results from the application.*
 ## Repository structure
 
 `app.py` is the UI; `src/model.py` contains synthetic data generation and model evaluation; `tests/` contains focused checks; `docs/` contains the data dictionary, technical documentation, model card, and user guide; `assets/` contains diagrams and screenshots.
