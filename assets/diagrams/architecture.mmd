@@ -1,0 +1,8 @@
+flowchart LR
+  A[Seeded synthetic applications] --> B[Stratified train/test split]
+  B --> C[Logistic regression baseline]
+  B --> D[Gradient boosting + calibration]
+  C --> E[SHAP feature contributions]
+  D --> F[Holdout metrics and review threshold]
+  F --> G[Segment diagnostics and downloadable queue]
+  E --> G
